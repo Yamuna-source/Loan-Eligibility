@@ -1,0 +1,17 @@
+{
+    "users": [ 
+        {
+            "id":1,
+            "name":"john doe",
+            "email":"johndoe@gmail.com",
+            "password":"123456"
+        },
+        {
+            "id":2,
+            "name":"jain smith",
+            "email":"jainsmith@gmail.com",
+            "password":"jain123"
+        }
+    ],
+    "FinancialInfo":[]
+}
